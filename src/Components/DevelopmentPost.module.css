@@ -1,0 +1,179 @@
+.postContainer {
+    
+    margin-top: 2vh;
+    background-color: rgba(230, 230, 250, 0.3);
+    position: relative;
+    border-radius: 7px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5), 0 0 5px rgba(13, 203, 241, 0.6);
+    overflow: hidden;
+
+}
+
+.titleText
+{
+    font-size: 4vh;
+    line-height: 3.5vh;
+    padding-left: 3%;
+    padding-top: 2%;
+    padding-bottom: 0.2vh;
+    
+    font-family: Electrolize, sans-serif;
+    color: #3c4a77f9;
+    text-shadow: 0 0 3px rgba(94, 246, 223, 0.6);
+    position:relative;
+}
+
+.date
+{
+    font-size: 2vh;
+    padding-left: 3%;
+    padding-top: 0;
+    font-family: Electrolize, sans-serif;
+    color: #344057;
+
+}
+
+.textContent
+{
+    font-size: 2vh;
+    font-family: Electrolize, sans-serif;
+    color: #d4e2fcec;
+    padding-left: 3%;
+    padding-right: 2%;
+    line-height: 2.5vh;
+    margin-top: 0.8vh;
+    margin-bottom: 1.5vh;
+}
+
+.largeTextContent
+{
+    font-size: 2.2vh;
+    font-family: Electrolize, sans-serif;
+    color: #73ecffec;
+    padding-left: 3%;
+    padding-right: 2%;
+    line-height: 2.5vh;
+    margin-top: 0.8vh;
+    margin-bottom: 1.5vh;
+    font-style: italic;
+}
+
+
+@font-face {
+    font-family: 'Orbitron';
+    src: url('/Fonts/Orbitron/OrbitronVariable.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Electrolize';
+    src: url('/Fonts/Electrolize/Electrolize-Regular.ttf')
+}
+
+.innerContainer {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+}
+/* Bottom fade via CSS mask */
+.innerContainerFadeBottom {
+  --fade-size: 50%;         /* how tall the fade is */
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    #000 0%,
+    #000000 calc(100% - var(--fade-size)),
+     #0000002d calc(80%),
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    #000000 0%,
+    #000000b6 calc(100% - var(--fade-size)),
+    #0000002d calc(80%),
+    
+    transparent 100%
+  );
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+}
+
+.extendButton {
+    position: absolute;
+    background-color: rgba(50, 239, 214, 0.05);
+    
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.extendButton:hover {
+    background-color: rgba(50, 239, 214, 0.2);
+}
+
+.extendButtonIcon
+{
+
+}
+
+.extendButtonIcon:hover {
+    transform: translateY(1px);
+    stroke: rgba(178, 247, 237, 0.705)
+}
+
+.imageContent {
+    width: 50%;
+    height: auto;
+    place-self: center;
+    display: block;
+    border-radius: 5px;
+    margin-top: 4vh;
+    margin-bottom: 4vh;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5), 0 0 5px rgba(13, 203, 241, 0.6);
+    
+}
+
+.doubleImageContent {
+    width: 90%;
+    display: flex;
+    height: auto;
+    place-self: center;
+    justify-content: space-around;
+    border-radius: 5px;
+    margin-top: 4vh;
+    margin-bottom: 4vh;
+    
+    
+}
+.halfWidthImage {
+    width: 45%;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5), 0 0 5px rgba(13, 203, 241, 0.6);
+
+}
+
+.videoContent {
+    width: 90%;
+    height: auto;
+    place-self: center;
+    display: block;
+    border-radius: 5px;
+    margin-top: 4vh;
+    margin-bottom: 4vh;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5), 0 0 5px rgba(13, 203, 241, 0.6);
+}
+
+.wideImageContent {
+    width: 90%;
+    height: auto;
+    place-self: center;
+    display: block;
+    border-radius: 5px;
+    margin-top: 4vh;
+    margin-bottom: 4vh;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5), 0 0 5px rgba(13, 203, 241, 0.6);
+}

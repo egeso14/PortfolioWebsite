@@ -1,0 +1,24 @@
+.glassEffect{
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.367), rgba(255, 255, 255, 0));
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 10px;
+    border:1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    
+    
+}
+.projectsTitle{
+    font-size: 4.39vh;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #96e4ebcf;
+    text-shadow: rgb(8, 163, 215) 0 0 15px, rgb(214, 214, 214) 0 0 2px, rgb(26, 60, 180) 0 0 20px;
+    box-shadow:inset rgba(36, 108, 196, 0.592) 0 0 10px 5px, rgb(25, 55, 163) 0 0 10px 5px;
+}
+
+@media screen and (aspect-ratio: 1/1){ 
+    .projectsTitle{
+        font-size: 3.5vh;
+    }
+}

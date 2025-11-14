@@ -1,0 +1,12 @@
+.rightButton {
+    position: relative;
+    top: 80%;
+    left: 90%;
+    width: 3rem;
+    height: 3rem;
+    background-image: url("/Sprites/right_arrow.png");
+    background-size: cover;
+}
+.glowBox {
+    box-shadow:  0 0 5px #00b7ff, 0 0 10px #0754eef8;
+}

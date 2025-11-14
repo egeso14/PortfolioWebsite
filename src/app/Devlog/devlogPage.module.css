@@ -1,0 +1,39 @@
+.titleShadow {
+    text-shadow: 0 0 10px #024892, 0 0 20px #024892, 0 0 30px #024892;
+}
+
+.titleLetterSpacing{
+    letter-spacing: 0.24vw;
+}
+
+.textColor {
+    color: #74e5f7;
+}
+
+.textFont
+{
+    font-family: 'Orbitron', sans-serif;
+}
+
+.position{
+    position: absolute;
+    top: 5.5vh;
+    left: 15vw;
+}
+
+.titlePadding
+{
+    padding-top: 0.5vh;
+    padding-bottom: 1vh;
+}
+
+@font-face {
+    font-family: 'Orbitron';
+    src: url('/Fonts/Orbitron/OrbitronVariable.ttf') format('truetype');
+}
+
+.postsContainer {
+    position: relative;
+    margin-left: 38.5vw;
+    margin-bottom: 5vh;
+}

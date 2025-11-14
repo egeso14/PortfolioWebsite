@@ -1,0 +1,37 @@
+.container {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+}
+
+.text1 {
+    position: absolute;
+    top: 40%;
+    left: 40%;
+    
+    font-size: 2rem;
+    color: #19fad5;
+    text-shadow: 0 0 5px #1955fa, 0 0 7px #1937fa, 0 0 10px #19faf6;  
+    text-align: center;
+}
+.text2 {
+  position: absolute;
+  top: 45%;
+  left: 40%;
+  
+  font-size: 1.5rem;
+  color: #46d2fc;
+  text-shadow: 0 0 5px #1955fa, 0 0 7px #1937fa, 0 0 10px #19faf6;  
+  text-align: center;
+}
+
+.glassEffect{
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+  backdrop-filter: blur(1px);
+  -webkit-backdrop-filter: blur(1px);
+  border-radius: 10px;
+  border:1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  
+  
+}

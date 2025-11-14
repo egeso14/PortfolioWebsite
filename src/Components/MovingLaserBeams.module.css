@@ -1,0 +1,21 @@
+.neonTrail1{
+    position: absolute;
+    top: 2%;
+    left: -20%;
+    width: 21.57vw;
+    height: 1.14vh;
+    background: #5bd3ee;
+    border-radius: 8px;
+    box-shadow: inset 0 0 2px 2px hsl(211, 97%, 29%), 0 0 10px 10px #024892;
+    z-index: 1;
+}
+.neonTrail2{
+    position: absolute;
+    top: 13%;
+    left: 105%;
+    width: 21.57vw;
+    height: 1.14vh;
+    background: #5bd3ee;
+    border-radius: 8px;
+    box-shadow: inset 0 0 2px 2px #024892, 0 0 10px 10px #024892;
+}

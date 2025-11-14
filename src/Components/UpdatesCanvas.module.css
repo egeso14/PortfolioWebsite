@@ -1,0 +1,40 @@
+.canvasPosition {
+    position: absolute;
+    top: 0;
+    left: 0;
+    
+    width: full;
+    height: full;
+}
+.drawLine {
+
+    position: absolute;
+    width: 3px;
+    height: 1.5px;
+    background: #416c77;
+    border-radius: 8px;
+    z-index: 1;
+   
+}
+
+
+    
+
+.screenArea {
+    position: absolute;
+    top: 45.27vh;
+    left: 14.757vw;
+    width: 23.437vw;
+    height: 33vh;
+    border-radius: 10px;
+    z-index: 6px;
+    backdrop-filter: blur(10px);
+    display:none;
+    padding: 4px;
+}
+
+
+
+
+  
+  

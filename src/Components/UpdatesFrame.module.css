@@ -1,0 +1,41 @@
+.glassEffect{
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 10px;
+    border:1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px 0 rgb(98, 235, 247);
+}
+
+.updateText{
+    margin-left: 0.463vw;
+    margin-bottom: 0.22vh;
+    margin-right: 0.6945vw;
+    font-family: 'dogica';
+    font-size: 1.23vh;
+    color: #36eff6;
+    text-shadow: 0 0 2px #0a0a8b, 0 0 4px #06a6e0;
+    padding: 2px;
+    margin-top: 1px;
+    
+   
+}
+
+.date{
+    margin-right: 0.463vw;
+    margin-bottom: 0.22vh;
+    font-family: 'dogica';
+    font-size: 1.23vh;
+    color: #52eff7;
+    text-shadow: 0 0 2px #0a0a8b, 0 0 4px #06a6e0;
+    padding-bottom:1.5px;
+    margin-top: 1px;
+    
+}
+
+
+
+@font-face {
+    font-family: 'dogica';
+    src: url('/Fonts/dogica/TTF/dogicapixel.ttf')
+}

@@ -1,0 +1,16 @@
+:root {
+    --visibility1: visible;
+    --visibility2: visible;
+    --updatesLineReactiveWidth: 15.39vw;
+    --updatesLineReactiveWithWrapper: var(--updatesLineReactiveWidth);
+}
+
+@media (aspect-ratio < 1/1) {
+    :root {
+        --visibility1: hidden;
+        --visibility2: visible;
+        --updatesLineReactiveWidth: 30vw;
+        
+    }
+
+}

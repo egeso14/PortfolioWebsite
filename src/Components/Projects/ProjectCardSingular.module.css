@@ -1,0 +1,144 @@
+.glassEffect{
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 10px;
+    border:1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);  
+}
+
+.cardDimensions
+{   
+    height: 65vh;
+    width: 22vw;
+    min-width: 380px;
+    margin: 2.5%;
+    align-content: flex-start;
+
+}
+
+.cardView
+{
+    box-shadow: 0 4px 5px 3px rgba(59, 241, 238, 0.459);
+    transition: all 0.5s ease 0s;
+}
+
+
+
+.cardButtonDimensions
+{
+    max-width: 25%;
+    min-width: 25%;
+    max-height: 8%;
+    min-height: 7%;
+    margin-left: 0.6vw; 
+    margin-right: 0.6vw;
+
+            
+
+}
+
+.cardButtonView
+{
+    border-radius: 3px;
+    box-shadow: 0 1px 2px 2px rgba(146, 243, 233, 0.827);
+    transition: all 0.3s ease 0s;
+    background-color: rgba(14, 243, 228, 0.561);
+}
+
+.cardButtonView:hover
+{
+    box-shadow: 0 2px 3px 3px rgba(28, 185, 253, 0.827);
+    background-color: rgba(0, 139, 253, 0.845);
+}
+
+.cardImageDimensions
+{
+    max-height: 35%;
+    height: auto;
+    margin: 1vw;
+    margin-top: 3vh;
+    margin-bottom: 0vh;
+}
+
+.cardImageView
+{
+    border-radius: 10px;
+    border-color: rgba(108, 245, 243, 0.529);
+    border-width: 3px;
+    transition: all 0.3s ease 0s;
+}
+.cardImageView:hover
+{
+    border-color: rgba(0, 139, 253, 0.845);
+    transform: scale(1.05);
+}
+
+.nextArrowColor
+{
+    color: white;
+    text-shadow: 0 0 4px rgb(0, 76, 253), 0 0 8px rgba(45, 143, 255, 0.775), 0 0 12px rgba(28, 247, 255, 0.685);
+}
+.nextArrowColor:hover
+{
+    color: rgba(183, 253, 251, 0.748);
+    
+}
+
+.cardImageFit
+{
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    display: block;
+    position: center;
+    border-radius: 8px;
+}
+
+.titleText
+{
+    color: rgb(191, 245, 240);
+    width: 90%;
+
+    margin-bottom: 1vh;
+    margin-top: 2.5vh;
+    font-size: 2.5vh;
+    align-items: center;
+    align-content: center;
+    text-align: center;
+    font-family:'Times New Roman', Times, serif
+    
+}
+
+.descriptionText
+{
+    color: white;
+    width: 95%;
+    padding-left: 1vw;
+    justify-items: center;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 1.7vh;
+    margin-top: 0;
+    text-align: center;
+    margin-right: 0.8vw;
+
+}
+
+.steamIcon
+{
+    color: white;
+
+}
+.steamText
+{
+    color: white;
+    font-size: 1.5vh;
+    margin-left: 0.3vw;
+    margin-top: 0vh;
+    font-size: 2vh;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+@font-face {
+    font-family: 'Orbitron';
+    src: url('/Fonts/Orbitron/OrbitronVariable.ttf') format('truetype');
+}

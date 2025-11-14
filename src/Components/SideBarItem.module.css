@@ -1,0 +1,19 @@
+.sideBarItem {
+    padding-left: 1px;
+    padding-top: 2.6vh;
+    font-size: 1.8vh;
+    box-shadow: 0 4px 2px -2px black;
+    
+}
+.sideBarButton {
+   
+    box-shadow: inset 0 0 0 2px #024892, 0 3px 2px -2px black;
+    transition: 0.5s;
+    
+}
+.sideBarButton:hover {
+    box-shadow: inset 0 0 0 2px #024892, 0 3px 2px -2px black, 0 0 10px 2px #024892;
+    width: 11.11vw;
+    padding-left: 0.579vw;
+    
+}
